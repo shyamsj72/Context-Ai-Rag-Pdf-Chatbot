@@ -1,0 +1,24 @@
+# Environment
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Chroma DB data
+backend/chroma_db/
+
+# Uploaded documents
+backend/uploads/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
